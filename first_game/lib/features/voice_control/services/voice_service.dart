@@ -1,5 +1,4 @@
 import 'dart:async';
-import 'package:dio/dio.dart';
 import '../../../core/services/api_client.dart';
 import '../models/voice_command_model.dart';
 
@@ -8,8 +7,11 @@ class VoiceService {
 
   Future<VoiceCommand> processCommand(String text) async {
     try {
-      final response = await _apiClient.post('/command', data: {'command': text});
-      
+      final response = await _apiClient.post(
+        '/command',
+        data: {'command': text},
+      );
+
       String responseText = 'Command sent to Slick Sync...';
       if (response.statusCode == 200) {
         responseText = 'Command executed: $text';
