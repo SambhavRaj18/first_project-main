@@ -11,16 +11,34 @@
 [![License](https://img.shields.io/badge/License-MIT-purple.svg)](LICENSE)
 
 <p align="center">
-  A production-ready, beautifully animated cross-platform Flutter application engineered to serve as the unified mobile/desktop dashboard for the <b>Slick_Sync</b> and <b>MultiModeControlSystem</b> IoT ecosystem.
+  A cross-platform cross-platform Flutter application engineered to serve as the unified mobile/desktop dashboard for the <b>Slick_Sync</b> and <b>MultiModeControlSystem</b> IoT ecosystem.
 </p>
 
 </div>
+
+
+## Project at a glance
+
+**Cross-platform smart-home companion application**
+
+Provides a Flutter dashboard for device controls, room views, voice interaction and Firebase or local REST connectivity.
+
+| Area | Summary |
+| --- | --- |
+| Technology | Flutter · Dart · Firebase · Riverpod · Hive |
+| Status | Portfolio / engineering prototype |
+| Reproduce | Follow the setup and validation instructions below. |
+
+### Validation and responsible use
+
+Platform builds, synchronization latency and offline behavior require device-level validation. Cached UI state does not guarantee physical device state.
+
 
 ---
 
 ## 📌 Application Architecture
 
-The application adopts a feature-driven clean architecture that combines **Riverpod** for dependency injection and **Provider** for reactive UI controller bindings, backed by **Firebase Realtime Database** for sub-50ms cloud synchronization and **Hive** for resilient offline state persistence.
+The application adopts a feature-driven clean architecture that combines **Riverpod** for dependency injection and **Provider** for reactive UI controller bindings, backed by **Firebase Realtime Database** for cloud state synchronization and **Hive** for resilient offline state persistence.
 
 ```
 +---------------------------------------------------------------------------------------------------+
